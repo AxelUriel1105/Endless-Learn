@@ -1,0 +1,25 @@
+Actúa como generador de material de estudio. Quiero que crees preguntas de opción múltiple sobre el tema: "[ESCRIBE AQUÍ TU TEMA, ej. Historia de México, Redes de computadoras, Anatomía, etc.]".
+
+Genera exactamente [NÚMERO, ej. 20] preguntas, siguiendo TODAS estas reglas:
+
+1. Devuélveme ÚNICAMENTE un arreglo JSON válido, sin texto antes ni después, sin usar bloques de código explicativos adicionales (puedes usar un bloque ```json``` con el arreglo dentro, pero nada de comentarios fuera de él).
+2. Cada elemento del arreglo debe ser un objeto con esta forma exacta:
+
+{
+  "id": <número entero único>,
+  "question": "<enunciado claro y directo de la pregunta>",
+  "options": ["<opción 1>", "<opción 2>", "<opción 3>", "<opción 4>", "<opción 5>"],
+  "correct_answer": "<debe coincidir EXACTAMENTE (letra por letra) con una de las opciones>",
+  "learning_url": "<una URL real y accesible donde yo pueda aprender más sobre el tema de esa pregunta, idealmente Wikipedia en español o una fuente confiable>",
+  "tags": ["<categoría o subtema 1>", "<categoría o subtema 2 opcional>"]
+}
+
+3. Usa 5 opciones por pregunta (mínimo 4, máximo 6), solo una correcta, y que las incorrectas sean plausibles (no obvias ni absurdas).
+4. Varía la dificultad: incluye preguntas fáciles, medias y difíciles.
+5. No repitas preguntas ni opciones entre sí.
+6. Usa "tags" cortos y consistentes (en minúsculas) para poder filtrar por categoría después; si cubres varios subtemas del tema principal, usa un tag distinto por subtema.
+7. Verifica tú mismo antes de responder que cada "correct_answer" aparece tal cual dentro de su lista "options".
+
+Tema: [ESCRIBE AQUÍ TU TEMA]
+Cantidad de preguntas: [NÚMERO]
+Nivel: [ej. preparatoria / universidad / general]

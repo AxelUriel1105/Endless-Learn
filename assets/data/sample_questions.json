@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es el planeta más grande del sistema solar?",
+    "options": ["Marte", "Júpiter", "Saturno", "Neptuno", "Tierra"],
+    "correct_answer": "Júpiter",
+    "learning_url": "https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta)",
+    "tags": ["ciencia", "astronomía"]
+  },
+  {
+    "id": 2,
+    "question": "¿En qué año cayó el Muro de Berlín?",
+    "options": ["1975", "1989", "1991", "1998", "1985"],
+    "correct_answer": "1989",
+    "learning_url": "https://es.wikipedia.org/wiki/Muro_de_Berl%C3%ADn",
+    "tags": ["historia"]
+  },
+  {
+    "id": 3,
+    "question": "¿Cuál es la capital de Australia?",
+    "options": ["Sídney", "Melbourne", "Canberra", "Perth", "Brisbane"],
+    "correct_answer": "Canberra",
+    "learning_url": "https://es.wikipedia.org/wiki/Canberra",
+    "tags": ["geografía"]
+  },
+  {
+    "id": 4,
+    "question": "¿Qué estructura de datos sigue el principio 'último en entrar, primero en salir' (LIFO)?",
+    "options": ["Cola (Queue)", "Pila (Stack)", "Árbol binario", "Lista enlazada", "Grafo"],
+    "correct_answer": "Pila (Stack)",
+    "learning_url": "https://es.wikipedia.org/wiki/Pila_(inform%C3%A1tica)",
+    "tags": ["tecnología", "programación"]
+  },
+  {
+    "id": 5,
+    "question": "¿Cuál es el hueso más largo del cuerpo humano?",
+    "options": ["Húmero", "Fémur", "Tibia", "Radio", "Peroné"],
+    "correct_answer": "Fémur",
+    "learning_url": "https://es.wikipedia.org/wiki/F%C3%A9mur",
+    "tags": ["ciencia", "anatomía"]
+  },
+  {
+    "id": 6,
+    "question": "¿Quién pintó 'La noche estrellada'?",
+    "options": ["Pablo Picasso", "Claude Monet", "Vincent van Gogh", "Salvador Dalí", "Frida Kahlo"],
+    "correct_answer": "Vincent van Gogh",
+    "learning_url": "https://es.wikipedia.org/wiki/La_noche_estrellada",
+    "tags": ["arte"]
+  },
+  {
+    "id": 7,
+    "question": "¿Cuál es el resultado de 7 al cuadrado menos 9?",
+    "options": ["30", "35", "40", "42", "49"],
+    "correct_answer": "40",
+    "learning_url": "https://es.wikipedia.org/wiki/Cuadrado_perfecto",
+    "tags": ["matemáticas"]
+  },
+  {
+    "id": 8,
+    "question": "¿Qué lenguaje usa Flutter como base para construir apps multiplataforma?",
+    "options": ["Kotlin", "Swift", "Dart", "JavaScript", "Java"],
+    "correct_answer": "Dart",
+    "learning_url": "https://es.wikipedia.org/wiki/Dart_(lenguaje_de_programaci%C3%B3n)",
+    "tags": ["tecnología", "programación"]
+  }
+]
