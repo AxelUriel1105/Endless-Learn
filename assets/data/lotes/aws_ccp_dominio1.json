@@ -1,0 +1,194 @@
+[
+  {
+    "id": 101,
+    "question": "¿Cuál de las siguientes NO es una de las seis ventajas de la computación en la nube según AWS?",
+    "options": ["Cambiar gastos de capital por gastos variables", "Beneficiarse de economías de escala masivas", "Dejar de adivinar sobre la capacidad", "Aumentar la velocidad y la agilidad", "Comprar y mantener tus propios centros de datos"],
+    "correct_answer": "Comprar y mantener tus propios centros de datos",
+    "learning_url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "tags": ["aws-ccp", "dominio-1", "beneficios"]
+  },
+  {
+    "id": 102,
+    "question": "Una empresa necesita aumentar o disminuir automáticamente la cantidad de instancias EC2 según la demanda de tráfico en tiempo real. ¿Qué beneficio de la nube de AWS describe mejor esta capacidad?",
+    "options": ["Elasticidad", "Alta disponibilidad", "Seguridad", "Gobernanza", "Latencia"],
+    "correct_answer": "Elasticidad",
+    "learning_url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "tags": ["aws-ccp", "dominio-1", "beneficios"]
+  },
+  {
+    "id": 103,
+    "question": "¿Qué beneficio de AWS permite a una empresa implementar aplicaciones en múltiples Regiones de AWS en cuestión de minutos para atender a usuarios de todo el mundo?",
+    "options": ["Ir globalmente en minutos", "Elasticidad", "Escalabilidad vertical", "Gobernanza de TI", "Recuperación ante desastres"],
+    "correct_answer": "Ir globalmente en minutos",
+    "learning_url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "tags": ["aws-ccp", "dominio-1", "beneficios"]
+  },
+  {
+    "id": 104,
+    "question": "Una aplicación debe seguir funcionando incluso si una zona de disponibilidad completa deja de estar operativa. ¿Qué característica de la nube de AWS ayuda a lograr esto?",
+    "options": ["Alta disponibilidad", "Elasticidad", "Economía de escala", "Gasto de capital (CapEx)", "Latencia de red"],
+    "correct_answer": "Alta disponibilidad",
+    "learning_url": "https://aws.amazon.com/es/what-is-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "beneficios"]
+  },
+  {
+    "id": 105,
+    "question": "¿Cuál es la diferencia principal entre elasticidad y escalabilidad en la nube de AWS?",
+    "options": ["La elasticidad ajusta los recursos automáticamente según la demanda, mientras que la escalabilidad es la capacidad de aumentar la capacidad para soportar más carga", "La elasticidad y la escalabilidad significan exactamente lo mismo en AWS", "La escalabilidad solo aplica a bases de datos, la elasticidad solo aplica a servidores", "La elasticidad es un concepto de seguridad, la escalabilidad es un concepto de red", "La escalabilidad únicamente puede lograrse apagando servidores manualmente"],
+    "correct_answer": "La elasticidad ajusta los recursos automáticamente según la demanda, mientras que la escalabilidad es la capacidad de aumentar la capacidad para soportar más carga",
+    "learning_url": "https://aws.amazon.com/es/what-is-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "beneficios"]
+  },
+  {
+    "id": 106,
+    "question": "Gracias a las economías de escala de AWS, ¿qué suele ocurrir con los precios de los servicios a lo largo del tiempo?",
+    "options": ["Tienden a bajar conforme AWS crece y optimiza su infraestructura", "Siempre suben cada año sin excepción", "Se mantienen fijos por contrato de 10 años", "Dependen únicamente del clima de la región", "Solo bajan si el cliente paga una membresía premium"],
+    "correct_answer": "Tienden a bajar conforme AWS crece y optimiza su infraestructura",
+    "learning_url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+    "tags": ["aws-ccp", "dominio-1", "beneficios"]
+  },
+  {
+    "id": 107,
+    "question": "Una empresa utiliza Amazon EC2 para tener control total sobre el sistema operativo y el middleware de sus servidores virtuales. ¿Qué modelo de computación en la nube representa esto?",
+    "options": ["Infraestructura como servicio (IaaS)", "Plataforma como servicio (PaaS)", "Software como servicio (SaaS)", "Nube privada", "Nube on-premises"],
+    "correct_answer": "Infraestructura como servicio (IaaS)",
+    "learning_url": "https://aws.amazon.com/es/types-of-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "modelos-nube"]
+  },
+  {
+    "id": 108,
+    "question": "Amazon Chime es un ejemplo de aplicación que un usuario final consume directamente sin administrar servidores ni infraestructura subyacente. ¿Qué modelo de computación en la nube representa?",
+    "options": ["Software como servicio (SaaS)", "Infraestructura como servicio (IaaS)", "Plataforma como servicio (PaaS)", "Nube híbrida", "Contenedor como servicio"],
+    "correct_answer": "Software como servicio (SaaS)",
+    "learning_url": "https://aws.amazon.com/es/types-of-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "modelos-nube"]
+  },
+  {
+    "id": 109,
+    "question": "Un desarrollador sube su código a AWS Elastic Beanstalk, y AWS se encarga de aprovisionar los servidores, el balanceo de carga y el escalado automáticamente. ¿Qué modelo de computación en la nube es este?",
+    "options": ["Plataforma como servicio (PaaS)", "Infraestructura como servicio (IaaS)", "Software como servicio (SaaS)", "On-premises", "Nube privada"],
+    "correct_answer": "Plataforma como servicio (PaaS)",
+    "learning_url": "https://aws.amazon.com/es/types-of-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "modelos-nube"]
+  },
+  {
+    "id": 110,
+    "question": "Una empresa mantiene algunos sistemas heredados en su propio centro de datos mientras ejecuta nuevas aplicaciones en AWS, conectando ambos entornos. ¿Qué modelo de despliegue está utilizando?",
+    "options": ["Nube híbrida", "Nube pública", "Nube privada", "On-premises puro", "Multi-nube exclusivamente"],
+    "correct_answer": "Nube híbrida",
+    "learning_url": "https://aws.amazon.com/es/types-of-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "modelos-nube"]
+  },
+  {
+    "id": 111,
+    "question": "¿Cuál de las siguientes describe mejor el modelo de despliegue \"on-premises\" (nube privada tradicional)?",
+    "options": ["La infraestructura se aloja y administra por completo dentro del propio centro de datos de la empresa", "Los recursos se comparten públicamente entre miles de clientes de AWS", "AWS administra toda la infraestructura sin intervención del cliente", "Los servidores están físicamente dentro de una región de AWS", "Es lo mismo que una nube pública pero con otro nombre"],
+    "correct_answer": "La infraestructura se aloja y administra por completo dentro del propio centro de datos de la empresa",
+    "learning_url": "https://aws.amazon.com/es/types-of-cloud-computing/",
+    "tags": ["aws-ccp", "dominio-1", "modelos-nube"]
+  },
+  {
+    "id": 112,
+    "question": "En el modelo de nube pública de AWS, ¿quién es dueño y opera la infraestructura física (centros de datos, hardware, red global)?",
+    "options": ["AWS", "El cliente exclusivamente", "Un tercero contratado por el cliente", "Nadie, es completamente virtual", "El proveedor de internet local"],
+    "correct_answer": "AWS",
+    "learning_url": "https://aws.amazon.com/es/compliance/shared-responsibility-model/",
+    "tags": ["aws-ccp", "dominio-1", "modelos-nube"]
+  },
+  {
+    "id": 113,
+    "question": "¿Qué significa que AWS permita \"cambiar gastos de capital (CapEx) por gastos variables (OpEx)\"?",
+    "options": ["En vez de invertir grandes sumas por adelantado en centros de datos, la empresa paga solo por lo que usa", "La empresa debe pagar toda la infraestructura de un solo pago anual", "AWS obliga a firmar contratos de compra de hardware", "El gasto de capital siempre es más barato que el gasto operativo en la nube", "No hay ninguna diferencia entre CapEx y OpEx en la nube"],
+    "correct_answer": "En vez de invertir grandes sumas por adelantado en centros de datos, la empresa paga solo por lo que usa",
+    "learning_url": "https://aws.amazon.com/es/economics/",
+    "tags": ["aws-ccp", "dominio-1", "economia"]
+  },
+  {
+    "id": 114,
+    "question": "Una empresa que antes compraba servidores físicos (una gran inversión inicial) ahora paga mensualmente solo por los recursos de AWS que consume. Este cambio es un ejemplo de:",
+    "options": ["Pasar de CapEx a OpEx", "Pasar de OpEx a CapEx", "Aumentar su TCO", "Reducir su escalabilidad", "Migrar a on-premises"],
+    "correct_answer": "Pasar de CapEx a OpEx",
+    "learning_url": "https://aws.amazon.com/es/economics/",
+    "tags": ["aws-ccp", "dominio-1", "economia"]
+  },
+  {
+    "id": 115,
+    "question": "¿Qué mide el Costo Total de Propiedad (TCO, por sus siglas en inglés)?",
+    "options": ["El costo completo de poseer y operar una solución de TI a lo largo del tiempo, incluyendo hardware, personal, mantenimiento y energía, no solo el precio de compra", "Únicamente el precio de la factura mensual de AWS", "Solo el costo de la licencia de software", "El precio de un servidor físico nuevo", "El costo de contratar a un solo empleado de TI"],
+    "correct_answer": "El costo completo de poseer y operar una solución de TI a lo largo del tiempo, incluyendo hardware, personal, mantenimiento y energía, no solo el precio de compra",
+    "learning_url": "https://aws.amazon.com/es/economics/",
+    "tags": ["aws-ccp", "dominio-1", "economia"]
+  },
+  {
+    "id": 116,
+    "question": "¿Cuál de las siguientes es una herramienta de AWS que ayuda a estimar el costo de ejecutar una carga de trabajo en la nube antes de migrarla?",
+    "options": ["AWS Pricing Calculator", "Amazon Chime", "AWS Well-Architected Tool", "Amazon Route 53", "AWS Config"],
+    "correct_answer": "AWS Pricing Calculator",
+    "learning_url": "https://aws.amazon.com/es/economics/",
+    "tags": ["aws-ccp", "dominio-1", "economia"]
+  },
+  {
+    "id": 117,
+    "question": "Al comparar el TCO de mantener un centro de datos propio contra usar AWS, ¿cuál de los siguientes SÍ debe incluirse en el cálculo de un centro de datos propio?",
+    "options": ["Costos de electricidad, refrigeración, espacio físico y personal de mantenimiento", "Solo el precio de compra de los servidores", "Únicamente la factura de internet", "El costo de un solo disco duro", "Nada, los centros de datos propios no tienen costos adicionales"],
+    "correct_answer": "Costos de electricidad, refrigeración, espacio físico y personal de mantenimiento",
+    "learning_url": "https://aws.amazon.com/es/economics/",
+    "tags": ["aws-ccp", "dominio-1", "economia"]
+  },
+  {
+    "id": 118,
+    "question": "¿Por qué el modelo de pago por uso (pay-as-you-go) de AWS suele reducir el desperdicio de recursos en comparación con comprar infraestructura física?",
+    "options": ["Porque solo se paga por la capacidad que realmente se utiliza, sin necesidad de sobredimensionar por adelantado", "Porque AWS regala créditos ilimitados a todas las empresas", "Porque los servidores físicos son gratuitos después de 5 años", "Porque no existen costos de red en la nube", "Porque el pago por uso elimina cualquier necesidad de monitorear el gasto"],
+    "correct_answer": "Porque solo se paga por la capacidad que realmente se utiliza, sin necesidad de sobredimensionar por adelantado",
+    "learning_url": "https://aws.amazon.com/es/economics/",
+    "tags": ["aws-ccp", "dominio-1", "economia"]
+  },
+  {
+    "id": 119,
+    "question": "¿Cuántos pilares tiene actualmente el AWS Well-Architected Framework?",
+    "options": ["Seis", "Cuatro", "Cinco", "Tres", "Ocho"],
+    "correct_answer": "Seis",
+    "learning_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "tags": ["aws-ccp", "dominio-1", "well-architected"]
+  },
+  {
+    "id": 120,
+    "question": "El pilar del Well-Architected Framework enfocado en ejecutar y monitorear sistemas para entregar valor de negocio, y en mejorar continuamente los procesos y procedimientos, se llama:",
+    "options": ["Excelencia operativa", "Seguridad", "Fiabilidad", "Eficiencia del rendimiento", "Optimización de costos"],
+    "correct_answer": "Excelencia operativa",
+    "learning_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "tags": ["aws-ccp", "dominio-1", "well-architected"]
+  },
+  {
+    "id": 121,
+    "question": "¿Qué pilar del Well-Architected Framework se enfoca en la capacidad de un sistema para recuperarse de fallos y satisfacer la demanda de manera consistente?",
+    "options": ["Fiabilidad", "Seguridad", "Excelencia operativa", "Sostenibilidad", "Optimización de costos"],
+    "correct_answer": "Fiabilidad",
+    "learning_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "tags": ["aws-ccp", "dominio-1", "well-architected"]
+  },
+  {
+    "id": 122,
+    "question": "El pilar de \"Optimización de costos\" del Well-Architected Framework se enfoca principalmente en:",
+    "options": ["Evitar gastos innecesarios y obtener el mejor valor por el dinero invertido en la nube", "Encriptar todos los datos en reposo", "Aumentar la latencia de la red para ahorrar dinero", "Reducir la cantidad de usuarios que acceden al sistema", "Eliminar por completo el uso de Auto Scaling"],
+    "correct_answer": "Evitar gastos innecesarios y obtener el mejor valor por el dinero invertido en la nube",
+    "learning_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "tags": ["aws-ccp", "dominio-1", "well-architected"]
+  },
+  {
+    "id": 123,
+    "question": "¿Cuál de los siguientes es el pilar del Well-Architected Framework agregado más recientemente, enfocado en minimizar el impacto ambiental de las cargas de trabajo en la nube?",
+    "options": ["Sostenibilidad", "Seguridad", "Fiabilidad", "Excelencia operativa", "Eficiencia del rendimiento"],
+    "correct_answer": "Sostenibilidad",
+    "learning_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "tags": ["aws-ccp", "dominio-1", "well-architected"]
+  },
+  {
+    "id": 124,
+    "question": "El pilar de \"Eficiencia del rendimiento\" del AWS Well-Architected Framework se refiere a:",
+    "options": ["Usar los recursos de TI de manera eficiente para cumplir con los requisitos del sistema y mantener esa eficiencia conforme cambia la demanda", "Proteger la información y los sistemas mediante controles de acceso", "Reducir el costo mensual de la factura de AWS", "Automatizar únicamente las tareas de seguridad", "Migrar servidores físicos a la nube sin ningún cambio"],
+    "correct_answer": "Usar los recursos de TI de manera eficiente para cumplir con los requisitos del sistema y mantener esa eficiencia conforme cambia la demanda",
+    "learning_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "tags": ["aws-ccp", "dominio-1", "well-architected"]
+  }
+]

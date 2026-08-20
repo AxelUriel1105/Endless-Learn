@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/foundation.dart';
 
 import '../models/question.dart';
@@ -15,12 +17,24 @@ class QuizController extends ChangeNotifier {
 
   final StorageService _storage;
   final QuestionRepository _repository;
+  final Random _random = Random();
 
   bool _ready = false;
   bool get ready => _ready;
 
   Question? _current;
   Question? get current => _current;
+
+  /// Opciones de [current] en un orden aleatorio, recalculado cada vez que
+  /// se muestra una pregunta (nueva o repetida), para que no se pueda
+  /// memorizar la posición de la respuesta correcta.
+  List<String> _currentOptions = [];
+  List<String> get currentOptions => _currentOptions;
+
+  void _setCurrent(Question? question) {
+    _current = question;
+    _currentOptions = question == null ? [] : (List<String>.from(question.options)..shuffle(_random));
+  }
 
   String? _selectedOption;
   String? get selectedOption => _selectedOption;
@@ -47,7 +61,7 @@ class QuizController extends ChangeNotifier {
     _correctCount = stats.$1;
     _wrongCount = stats.$2;
     if (bank.isNotEmpty) {
-      _current = _repository.nextQuestion();
+      _setCurrent(_repository.nextQuestion());
     }
     _ready = true;
     notifyListeners();
@@ -70,7 +84,7 @@ class QuizController extends ChangeNotifier {
       _repository.replaceAll(parsed);
     }
     await _storage.saveBank(_repository.all);
-    _current = _repository.nextQuestion();
+    _setCurrent(_repository.nextQuestion());
     _selectedOption = null;
     _answerState = AnswerState.unanswered;
     notifyListeners();
@@ -86,7 +100,7 @@ class QuizController extends ChangeNotifier {
     }
     _repository.selectedTags = tags;
     _storage.saveSelectedTags(tags);
-    _current = _repository.nextQuestion();
+    _setCurrent(_repository.nextQuestion());
     _selectedOption = null;
     _answerState = AnswerState.unanswered;
     notifyListeners();
@@ -95,7 +109,7 @@ class QuizController extends ChangeNotifier {
   void clearTagFilter() {
     _repository.selectedTags = [];
     _storage.saveSelectedTags([]);
-    _current = _repository.nextQuestion();
+    _setCurrent(_repository.nextQuestion());
     _selectedOption = null;
     _answerState = AnswerState.unanswered;
     notifyListeners();
@@ -123,7 +137,7 @@ class QuizController extends ChangeNotifier {
   }
 
   void nextQuestion() {
-    _current = _repository.nextQuestion();
+    _setCurrent(_repository.nextQuestion());
     _selectedOption = null;
     _answerState = AnswerState.unanswered;
     notifyListeners();
@@ -139,7 +153,7 @@ class QuizController extends ChangeNotifier {
   Future<void> clearBank() async {
     _repository.replaceAll([]);
     await _storage.clearBank();
-    _current = null;
+    _setCurrent(null);
     _selectedOption = null;
     _answerState = AnswerState.unanswered;
     notifyListeners();

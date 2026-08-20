@@ -145,7 +145,7 @@ class QuizScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                  ...question.options.map(
+                  ...controller.currentOptions.map(
                     (opt) => OptionTile(
                       text: opt,
                       isCorrectAnswer: opt == question.correctAnswer,
